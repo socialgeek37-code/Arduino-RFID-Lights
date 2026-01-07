@@ -1,1 +1,1 @@
-# Arduino-RFID-Lights
+I made this project in Middle School to help me understand RFID Card Readers. The code reads the card identification value, prints it on the serial output and then compares it to a pre-determined identification key. If it is correct, the LED turns on; if it is a specific wrong keycard, then it turns on a different LED.
